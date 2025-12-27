@@ -1,0 +1,74 @@
+<section class="contact-form">
+    <div class="left-info">
+         <h2>Begin Your Healing Journey</h2>
+    <p class="title">
+      Take the first step towards transformation. Reach out today.
+    </p>
+   <form [formGroup]="contactForm" (ngSubmit)="submitForm()">
+        <div class="input-group">
+        <input type="text" placeholder="Name" formControlName="name">
+      <div *ngIf="contactForm.get('name')?.invalid && contactForm.get('name')?.touched" style="color:red;">
+         Name is required
+       </div>
+  </div>
+
+      <div class="input-group">
+        <input type="tel" placeholder="Phone Number" formControlName="phone">
+        <div *ngIf="contactForm.get('phone')?.invalid && contactForm.get('phone')?.touched" style="color:red;">
+          Phone is required
+        </div>
+      </div>
+
+      <div class="input-group">
+        <input type="email" placeholder="Email" formControlName="email">
+        <div *ngIf="contactForm.get('email')?.invalid && contactForm.get('email')?.touched" style="color:red;">
+        Enter a valid email
+        </div>
+      </div>
+      <div class="input-group">
+        <select formControlName="service">
+          <option value="">Select Service</option>
+          <option>Sound Healing</option>
+          <option>Energy Cleansing</option>
+          <option>1:1 Healing Session</option>
+        </select>
+     </div>
+      <div class="input-group">
+        <textarea rows="4" placeholder="Message" formControlName="message"></textarea>
+      </div>
+      <button class="send-btn" type="submit">
+         Send Message
+      </button>
+    </form>
+    <div *ngIf="responseMessage">
+    <p>{{ responseMessage }}</p>
+    </div>
+  </div>
+  <div class="right-info">
+    <div class="card">
+        <h4> Phone</h4>
+        <p>+91 7879878998</p>
+        <p>Mon–Sat: 10 AM – 6 PM</p>
+    </div>
+    <div class="card">
+        <h4> Email</h4>
+        <p>healing@gmail.com</p>
+        <p>We respond within 24 hours</p>
+    </div>
+    <div class="card">
+        <h4>Location</h4>
+        <p>India</p>
+        <p>Online & in-person sessions</p>
+    </div>
+   <div class="booking">
+    <h3>Ready to Book ?</h3>
+    <p>Schedule your session instantly via WhatsApp</p>
+      <button class="whatsapp-btn" >
+         Book via WhatsApp
+      </button>
+    </div>
+  </div>
+  <div class="toast" *ngIf="showToast">
+  {{ toastMessage }}
+</div>
+</section>

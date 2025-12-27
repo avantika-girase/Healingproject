@@ -1,0 +1,17 @@
+<section class="faq-section">
+  <h2>Frequently Asked Questions</h2>
+  <p class="faq-subtitle">
+    Everything you need to know about your healing journey with us.
+  </p>
+
+  <div class="faq-box" *ngFor="let faq of faqs; let i = index">
+    <div class="faq-question" (click)="toggleFaq(i)">
+      <span>❓ {{ faq.question }}</span>
+      <span class="icon">{{ faq.open ? '−' : '+' }}</span>
+    </div>
+
+    <div class="faq-answer" *ngIf="faq.open">
+      {{ faq.answer }}
+    </div>
+  </div>
+</section>

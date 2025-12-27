@@ -1,0 +1,49 @@
+.healing-space {
+  padding: 60px 20px;
+  background: linear-gradient(to bottom, #fde9ff, #fff);
+  text-align: center;
+}
+
+.healing-space h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: #6a1b9a;
+  margin-bottom: 25px;
+}
+
+/* Image Card */
+.healing-card {
+  max-width: 900px;
+  margin: auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(106, 27, 154, 0.25);
+}
+
+.healing-card img {
+  width: 100%;
+  display: block;
+  border-radius: 20px;
+}
+
+/* Slider dots */
+.slider-dots {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #d1a7e3;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.dot.active {
+  background: #6a1b9a;
+  width: 20px;
+  border-radius: 10px;
+}

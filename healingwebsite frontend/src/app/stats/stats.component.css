@@ -1,0 +1,11 @@
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+  background: #fff0ff;
+}
+
+.stat-box h2 {
+  color: #7a1fa2;
+  font-size: 32px;
+}

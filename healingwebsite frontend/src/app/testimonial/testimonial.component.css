@@ -1,0 +1,130 @@
+.transform-section {
+  background: linear-gradient(180deg, #f3d8ff, #fdf3ff);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.transform-section h2 {
+  font-size: 32px;
+  color: #5a0f7c;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto 50px;
+}
+
+.transform-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Phone Card */
+.phone-card {
+  width: 220px;
+  height: 420px;
+  background: #fff;
+  border-radius: 30px;
+  padding: 15px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Screen */
+.phone-screen {
+  width: 100%;
+  height: 100%;
+  background: #eef5ff;
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative Elements */
+.cloud {
+  width: 80px;
+  height: 40px;
+  background: #fff;
+  border-radius: 20px;
+  position: absolute;
+  top: 40px;
+  left: 70px;
+}
+
+.hill {
+  width: 300px;
+  height: 200px;
+  background: linear-gradient(#a8d8a8, #6fbf73);
+  border-radius: 50%;
+  position: absolute;
+  bottom: -120px;
+  left: -40px;
+}
+.dots {
+  margin-top: 30px;
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  margin: 0 5px;
+  background-color: #c79be3;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot.active {
+  background-color: #5a0f7c;
+}
+.healing-cta {
+  background: linear-gradient(135deg, #c55bdc, #7b1fa2);
+  padding: 70px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.healing-cta h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.healing-cta p {
+  font-size: 14px;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+  color: #f5e9fb;
+}
+
+.cta-btn {
+  background: #fff;
+  color: #7b1fa2;
+  border: none;
+  padding: 14px 30px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #f3d8ff;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .transform-cards {
+    gap: 20px;
+  }
+
+  .phone-card {
+    width: 200px;
+    height: 390px;
+  }
+}
